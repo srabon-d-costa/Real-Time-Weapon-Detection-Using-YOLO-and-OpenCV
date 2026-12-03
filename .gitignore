@@ -1,0 +1,51 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files
+dataset/images/train/*
+!dataset/images/train/.gitkeep
+dataset/images/val/*
+!dataset/images/val/.gitkeep
+dataset/images/test/*
+!dataset/images/test/.gitkeep
+
+dataset/labels/train/*
+!dataset/labels/train/.gitkeep
+dataset/labels/val/*
+!dataset/labels/val/.gitkeep
+dataset/labels/test/*
+!dataset/labels/test/.gitkeep
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Generated results
+results/predictions/*
+!results/predictions/.gitkeep
+results/metrics/*
+!results/metrics/.gitkeep
+results/plots/*
+!results/plots/.gitkeep
+
+# YOLO training runs
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
